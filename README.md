@@ -1,5 +1,7 @@
 # 睛彩乐园 · Vision Garden
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一个无需构建、无需安装依赖的中文视觉互动网页项目，使用原生 HTML、CSS、JavaScript 和 SVG。
 
 ## 功能
@@ -64,4 +66,4 @@ games/bus/              快上车（派车进站 / 按颜色变调的上车音�
 
 ## 许可证
 
-[MIT](LICENSE)，允许使用、修改及再分发，需保留原许可证和版权声明。
+[MITNC-1.0](LICENSE)，授权范围和排除条款详见许可全文。
