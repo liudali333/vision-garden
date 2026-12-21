@@ -1,6 +1,6 @@
 # 睛彩乐园 · Vision Garden
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 一个无需构建、无需安装依赖的中文视觉互动网页项目，使用原生 HTML、CSS、JavaScript 和 SVG。
 
